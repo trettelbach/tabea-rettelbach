@@ -1,0 +1,48 @@
+.tl-year {
+  display: grid;
+  grid-template-columns: 6rem 1fr;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.tl-label {
+  margin: 0;
+  border: none;
+  font-weight: 700;
+}
+.tl-items {
+  border-left: 3px solid var(--bs-border-color, #e5e5e5);
+  padding-left: 1.5rem;
+}
+.tl-item {
+  position: relative;
+  background: var(--bs-tertiary-bg, #fafafa);
+  border: 1px solid var(--bs-border-color, #e5e5e5);
+  border-radius: 6px;
+  padding: 0.8rem 1rem;
+  margin-bottom: 0.8rem;
+}
+/* dot on the timeline */
+.tl-item::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.5rem - 7.5px);
+  top: 1.2rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--bs-primary, #f0a030);
+}
+.tl-title { margin-top: 0.2rem; }
+.tl-meta { margin-top: 0.4rem; font-size: 0.85em; }
+.tl-meta a { margin-left: 0.8rem; }
+.tl-badge {
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 0.8em;
+  opacity: 0.7;
+}
+
+/* stack the year above the entries on phones */
+@media (max-width: 576px) {
+  .tl-year { grid-template-columns: 1fr; }
+}
